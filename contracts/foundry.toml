@@ -52,10 +52,13 @@ fuzz.runs = 100
 
 [rpc_endpoints]
 arbitrum_sepolia = "${ALCHEMY_ARBITRUM_TESTNET_URL}"
+ethereum_sepolia = "${ALCHEMY_ETHEREUM_SEPOLIA_URL}"
 
 
 [profile.arbiscan]
 arbitrum_sepolia = { key = "${ARBISCAN_API_KEY}", url = "https://api-sepolia.arbiscan.io/api" }
+[profile.etherscan]
+sepolia = { key = "${ETHERSCAN_API_KEY}" }
 
 
 [fmt]
